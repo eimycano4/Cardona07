@@ -1,0 +1,11 @@
+Se evidenció que el método POST permite registrar
+nuevos reportes en el servidor mediante la URL
+http://localhost:3000/reportes.
+La información enviada fue almacenada correctamente.
+También se evidenció que el método GET permite
+consultar los reportes registrados en la misma URL.
+Los datos se mostraron en formato JSON.
+La respuesta incluyó la información almacenada.
+El servidor respondió sin errores durante las pruebas.
+La comunicación entre cliente y servidor fue exitosa.
+Esto confirmó el correcto funcionamiento de la API.
